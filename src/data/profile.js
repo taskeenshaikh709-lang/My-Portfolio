@@ -5,9 +5,8 @@ export const profile = {
   year: '2nd Year B.Tech',
   location: 'Navi Mumbai, India',
   coordinates: '19.0330° N, 73.0297° E',
-  // Placeholder email — replace with your preferred contact email
-  email: 'taskeen.shaikh.placeholder@example.com',
-  emailIsPlaceholder: true,
+  email: 'taskeenshaikh709@gmail.com',
+  emailIsPlaceholder: false,
   socials: {
     github: 'https://github.com/taskeenshaikh709-lang',
     linkedin:

@@ -140,6 +140,15 @@ export default function Contact() {
                 <ArrowUpRight className="w-4 h-4 text-[#777777] group-hover:text-[#111111]" />
               </a>
             </div>
+
+            <a
+              href={`mailto:${profile.email}`}
+              className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#111111] text-[#F8F7F3] text-xs sm:text-sm font-medium tracking-wide hover:bg-[#262626] transition-colors shadow-[0_10px_28px_rgba(17,17,17,0.14)]"
+            >
+              <Mail className="w-4 h-4" />
+              <span>Send me an email</span>
+              <ArrowUpRight className="w-4 h-4" />
+            </a>
           </div>
 
           {/* Right: Validated Contact Form */}
