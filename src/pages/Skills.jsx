@@ -5,18 +5,18 @@ import { skillChapters } from '../data/skills';
 
 export default function Skills() {
   return (
-    <PageTransition className="bg-[#080808] text-white min-h-screen pt-28 sm:pt-36 pb-24 dark-grain">
-      <div className="max-w-7xl mx-auto px-5 sm:px-8">
-        {/* Reference 3 Editorial Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-white/12 pb-10">
+    <PageTransition className="bg-[#080808] text-white min-h-screen pt-24 sm:pt-32 pb-16 sm:pb-24 dark-grain overflow-x-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8">
+        {/* Editorial Header */}
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-5 border-b border-white/12 pb-8 sm:pb-10">
           <div>
-            <p className="font-mono text-xs uppercase tracking-[0.22em] text-[#C4B5FD]">
-              03 // Content & Capabilities
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#C4B5FD]">
+              Capabilities & Stack
             </p>
-            <h1 className="font-serif italic text-5xl sm:text-6xl lg:text-7xl mt-3 tracking-tight">
+            <h1 className="font-serif italic text-3xl sm:text-5xl lg:text-6xl mt-3 tracking-tight">
               My Toolkit.
             </h1>
-            <p className="text-base sm:text-lg text-white/65 mt-3">
+            <p className="text-sm sm:text-lg text-white/65 mt-2.5">
               Technologies, tools and ideas I work with.
             </p>
           </div>
@@ -33,21 +33,21 @@ export default function Skills() {
           </div>
         </div>
 
-        {/* Reference 3: Vertical Fragmented Image Columns */}
-        <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-x-6 gap-y-14 items-start">
+        {/* Vertical Fragmented Image Columns */}
+        <div className="mt-10 sm:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-x-6 gap-y-10 sm:gap-y-12 items-start">
           {skillChapters.map((cat, idx) => (
             <motion.section
               key={cat.number}
-              initial={{ opacity: 0, y: 24 }}
+              initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.15 }}
-              transition={{ duration: 0.5, delay: (idx % 5) * 0.08 }}
+              viewport={{ once: true, amount: 0.1 }}
+              transition={{ duration: 0.45, delay: (idx % 5) * 0.06 }}
               className={`group flex flex-col ${cat.offsetClass}`}
             >
-              {/* Tall Vertical Panel with Overlapping Chapter Badge (Reference 3) */}
+              {/* Vertical Panel with Overlapping Chapter Badge */}
               <div className="relative">
                 <div
-                  className={`w-full h-64 sm:h-72 ${cat.heightClass} overflow-hidden border border-white/12 transition-transform duration-500 group-hover:-translate-y-1.5`}
+                  className={`w-full h-36 sm:h-52 ${cat.heightClass} overflow-hidden border border-white/12 transition-transform duration-500 group-hover:-translate-y-1.5`}
                 >
                   <SkillPanelArtwork
                     theme={cat.panelTheme}

@@ -8,6 +8,7 @@ import {
 import { AnimatePresence, MotionConfig } from 'framer-motion';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import IntroSplash from './components/IntroSplash';
 import Home from './pages/Home';
 import About from './pages/About';
 import Projects from './pages/Projects';
@@ -47,6 +48,7 @@ export default function App() {
     <MotionConfig reducedMotion="user">
       <BrowserRouter>
         <ScrollToTop />
+        <IntroSplash />
         <div className="min-h-screen flex flex-col">
           <Navbar />
           <main className="flex-1">

@@ -30,19 +30,19 @@ export default function ProjectDetail() {
   }
 
   return (
-    <PageTransition className="bg-[#080808] text-white min-h-screen pt-28 sm:pt-36 pb-24 dark-grain">
-      <div className="max-w-6xl mx-auto px-5 sm:px-8">
+    <PageTransition className="bg-[#080808] text-white min-h-screen pt-24 sm:pt-32 pb-16 sm:pb-24 dark-grain overflow-x-hidden">
+      <div className="max-w-6xl mx-auto px-4 sm:px-8">
         <Link
           to="/projects"
-          className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-white/60 hover:text-white transition-colors"
+          className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-white/60 hover:text-white transition-colors py-1"
         >
           <ArrowLeft className="w-4 h-4" />
-          <span>Back to Repository of Works</span>
+          <span>Back to Projects</span>
         </Link>
 
         {/* Title & Metadata */}
-        <div className="mt-8 border-b border-white/12 pb-10">
-          <div className="flex flex-wrap items-center gap-4 text-xs font-mono uppercase tracking-[0.2em] text-[#C4B5FD]">
+        <div className="mt-6 sm:mt-8 border-b border-white/12 pb-8 sm:pb-10">
+          <div className="flex flex-wrap items-center gap-2 sm:gap-4 text-xs font-mono uppercase tracking-[0.18em] text-[#C4B5FD]">
             <span>PROJECT {project.number}</span>
             <span>·</span>
             <span>{project.category}</span>
@@ -50,7 +50,7 @@ export default function ProjectDetail() {
             <span>{project.year}</span>
           </div>
 
-          <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl mt-4">
+          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl mt-4">
             {project.title}
           </h1>
           <p className="text-lg sm:text-xl text-white/65 mt-2">

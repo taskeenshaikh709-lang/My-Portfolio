@@ -30,28 +30,24 @@ const journeyPillars = [
 
 export default function About() {
   return (
-    <PageTransition className="bg-[#F8F7F3] text-[#111111] min-h-screen pt-28 sm:pt-36 pb-20 editorial-grain">
-      <div className="max-w-7xl mx-auto px-5 sm:px-8">
+    <PageTransition className="bg-[#F8F7F3] text-[#111111] min-h-screen pt-24 sm:pt-32 pb-16 sm:pb-20 editorial-grain overflow-x-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8">
         {/* Editorial Header */}
-        <div className="border-b border-[#111111]/12 pb-10">
-          <p className="font-mono text-xs uppercase tracking-[0.22em] text-[#777777]">
-            01 // Editorial Biography
+        <div className="border-b border-[#111111]/12 pb-8 sm:pb-10">
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#777777]">
+            About Me
           </p>
-          <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl mt-4 leading-[1.05]">
+          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl mt-3 leading-[1.08]">
             Driven by curiosity,{' '}
             <span className="italic">grounded in code & data.</span>
           </h1>
         </div>
 
         {/* Split Editorial Intro + Portrait */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 mt-12 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 mt-8 sm:mt-12 items-start">
           <div className="lg:col-span-5">
-            <div className="relative bg-white/70 border border-[#111111]/10 p-6 sm:p-8 shadow-[0_20px_50px_rgba(17,17,17,0.05)]">
-              <div className="flex items-center justify-between text-[11px] font-mono uppercase tracking-widest text-[#777777] mb-4">
-                <span>PORTRAIT // 2026</span>
-                <span>NAVI MUMBAI</span>
-              </div>
-              <div className="aspect-[4/5] w-full bg-[#EFECE4] overflow-hidden flex items-end justify-center">
+            <div className="relative bg-white/70 border border-[#111111]/10 p-5 sm:p-8 shadow-[0_20px_50px_rgba(17,17,17,0.05)]">
+              <div className="aspect-[4/5] max-h-[360px] sm:max-h-[440px] w-full bg-[#EFECE4] overflow-hidden flex items-end justify-center">
                 <img
                   src={portraitImg}
                   alt="Taskeen Shaikh"

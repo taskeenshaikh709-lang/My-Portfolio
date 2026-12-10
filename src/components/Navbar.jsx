@@ -23,10 +23,6 @@ export default function Navbar() {
     location.pathname.startsWith('/skills');
 
   useEffect(() => {
-    setMobileOpen(false);
-  }, [location.pathname]);
-
-  useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 18);
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
@@ -42,10 +38,11 @@ export default function Navbar() {
           : 'bg-transparent'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
         {/* Brand Logo */}
         <Link
           to="/"
+          onClick={() => setMobileOpen(false)}
           className={`font-serif text-xl sm:text-2xl font-semibold tracking-tight transition-colors ${
             isDarkRoute ? 'text-white' : 'text-[#111111]'
           }`}
@@ -91,7 +88,7 @@ export default function Navbar() {
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={mobileOpen}
-            className={`lg:hidden p-2.5 rounded-full border transition-colors ${
+            className={`lg:hidden p-2.5 min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-full border transition-colors ${
               isDarkRoute
                 ? 'border-white/15 text-white bg-white/5 hover:bg-white/10'
                 : 'border-[#111111]/12 text-[#111111] bg-white/80 hover:bg-white'
@@ -122,8 +119,9 @@ export default function Navbar() {
                   key={item.to}
                   to={item.to}
                   end={item.to === '/'}
+                  onClick={() => setMobileOpen(false)}
                   className={({ isActive }) =>
-                    `px-4 py-3 rounded-xl text-sm font-medium transition-colors ${
+                    `px-4 py-3.5 rounded-xl text-sm font-medium transition-colors ${
                       isActive
                         ? isDarkRoute
                           ? 'bg-white text-[#080808]'

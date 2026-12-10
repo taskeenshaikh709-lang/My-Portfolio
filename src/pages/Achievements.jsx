@@ -8,49 +8,49 @@ import {
 
 export default function Achievements() {
   return (
-    <PageTransition className="bg-[#F8F7F3] text-[#111111] min-h-screen pt-28 sm:pt-36 pb-20 editorial-grain">
-      <div className="max-w-7xl mx-auto px-5 sm:px-8">
+    <PageTransition className="bg-[#F8F7F3] text-[#111111] min-h-screen pt-24 sm:pt-32 pb-16 sm:pb-20 editorial-grain overflow-x-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8">
         {/* Header */}
-        <div className="border-b border-[#111111]/12 pb-10">
-          <p className="font-mono text-xs uppercase tracking-[0.22em] text-[#777777]">
-            04 // Milestones & Experience
+        <div className="border-b border-[#111111]/12 pb-8 sm:pb-10">
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#777777]">
+            Milestones & Experience
           </p>
-          <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl mt-4 leading-[1.05]">
+          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl mt-3 leading-[1.08]">
             Achievements &{' '}
             <span className="italic">Experience</span>
           </h1>
         </div>
 
         {/* Academic Achievements */}
-        <section className="mt-14">
-          <div className="flex items-baseline justify-between mb-8">
-            <h2 className="font-mono text-xs uppercase tracking-[0.22em] text-[#777777]">
+        <section className="mt-10 sm:mt-14">
+          <div className="flex items-baseline justify-between mb-6 sm:mb-8">
+            <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-[#777777]">
               Academic Achievements
             </h2>
             <span className="font-mono text-xs text-[#777777]">01 — 04</span>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
             {academicAchievements.map((item, idx) => (
               <motion.div
                 key={item.title}
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.45, delay: idx * 0.08 }}
-                className="bg-white/80 border border-[#111111]/10 p-6 sm:p-8 flex flex-col justify-between"
+                viewport={{ once: true, amount: 0.15 }}
+                transition={{ duration: 0.45, delay: idx * 0.06 }}
+                className="bg-white/80 border border-[#111111]/10 p-5 sm:p-8 flex flex-col justify-between"
               >
-                <div className="flex items-start justify-between gap-4">
-                  <div>
+                <div className="flex flex-wrap sm:flex-nowrap items-start justify-between gap-4">
+                  <div className="min-w-0">
                     <span className="inline-block font-mono text-[10px] uppercase tracking-widest px-2.5 py-1 bg-[#F3F1FA] text-[#111111]">
                       {item.tag}
                     </span>
-                    <h3 className="font-serif text-2xl sm:text-3xl mt-4">
+                    <h3 className="font-serif text-2xl sm:text-3xl mt-3">
                       {item.title}
                     </h3>
                   </div>
-                  <div className="text-right shrink-0">
-                    <span className="font-serif text-4xl sm:text-5xl leading-none text-[#111111]">
+                  <div className="text-left sm:text-right shrink-0">
+                    <span className="font-serif text-3xl sm:text-5xl leading-none text-[#111111]">
                       {item.number}
                     </span>
                     <span className="block font-mono text-[10px] tracking-widest text-[#777777] mt-1">

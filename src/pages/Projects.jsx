@@ -14,7 +14,7 @@ function ProjectActionBar({ project }) {
         href={project.githubUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white text-[#080808] text-xs font-medium hover:bg-[#C4B5FD] transition-colors"
+        className="inline-flex items-center gap-1.5 px-4 py-2.5 min-h-[40px] rounded-full bg-white text-[#080808] text-xs font-medium hover:bg-[#C4B5FD] transition-colors"
       >
         <GithubIcon className="w-3.5 h-3.5" />
         <span>View Source Code</span>
@@ -25,13 +25,13 @@ function ProjectActionBar({ project }) {
           href={project.liveUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#FACC15] text-[#080808] text-xs font-medium hover:bg-[#FDE047] transition-colors"
+          className="inline-flex items-center gap-1.5 px-4 py-2.5 min-h-[40px] rounded-full bg-[#FACC15] text-[#080808] text-xs font-medium hover:bg-[#FDE047] transition-colors"
         >
           <ExternalLink className="w-3.5 h-3.5" />
           <span>Live Demo</span>
         </a>
       ) : (
-        <span className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-white/15 text-white/55 text-xs font-mono">
+        <span className="inline-flex items-center gap-1.5 px-4 py-2.5 min-h-[40px] rounded-full border border-white/15 text-white/55 text-xs font-mono">
           <Clock className="w-3 h-3" />
           <span>Demo Coming Soon</span>
         </span>
@@ -39,7 +39,7 @@ function ProjectActionBar({ project }) {
 
       <Link
         to={`/projects/${project.id}`}
-        className="inline-flex items-center gap-1 px-3.5 py-2 rounded-full border border-white/20 text-white text-xs font-mono uppercase tracking-wider hover:border-white hover:bg-white/10 transition-colors"
+        className="inline-flex items-center gap-1 px-4 py-2.5 min-h-[40px] rounded-full border border-white/20 text-white text-xs font-mono uppercase tracking-wider hover:border-white hover:bg-white/10 transition-colors"
       >
         <span>View Project</span>
         <ArrowUpRight className="w-3.5 h-3.5" />
@@ -73,41 +73,35 @@ export default function Projects() {
   ];
 
   return (
-    <PageTransition className="bg-[#080808] text-white min-h-screen pt-28 sm:pt-36 pb-24 dark-grain">
-      <div className="max-w-7xl mx-auto px-5 sm:px-8">
-        {/* Reference 2 Top Archival Metadata */}
-        <div className="flex items-center justify-between text-[11px] font-mono uppercase tracking-[0.22em] text-white/45 mb-8">
-          <span>SOURCE / ARCHIVE / WORKS</span>
-          <span className="hidden sm:inline">TASKEEN SHAIKH</span>
-          <span>01 — 07</span>
-        </div>
-
-        {/* Reference 2 Editorial Serif Header + Two-Column Archival Intro */}
-        <div className="border-b border-white/12 pb-12">
-          <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl font-normal tracking-tight">
+    <PageTransition className="bg-[#080808] text-white min-h-screen pt-24 sm:pt-32 pb-16 sm:pb-24 dark-grain overflow-x-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8">
+        {/* Editorial Serif Header */}
+        <div className="border-b border-white/12 pb-8 sm:pb-12">
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#C4B5FD] mb-3">
+            Selected Projects · 01 — 07
+          </p>
+          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-normal tracking-tight">
             Repository of <span className="italic">Works</span>
           </h1>
 
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 mt-8 text-xs sm:text-sm text-white/60 leading-relaxed">
-            <p className="md:col-span-4 font-mono text-[12px] text-white/55">
-              This archive presents a curated collection of software engineering,
-              full-stack web, and exploratory data science projects built during
-              my undergraduate studies.
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-6 mt-6 sm:mt-8 text-xs sm:text-sm text-white/60 leading-relaxed">
+            <p className="md:col-span-5 font-mono text-[12px] text-white/60">
+              A curated collection of software engineering, full-stack web, and
+              exploratory data science projects built during my undergraduate
+              studies.
             </p>
-            <p className="md:col-span-4 font-mono text-[12px] text-white/55">
+            <p className="md:col-span-5 font-mono text-[12px] text-white/60">
               Each entry is documented with its core stack, architectural intent,
-              source repository, and live preview status—arranged as an
-              experimental, asymmetric studio index.
+              source repository, and live preview status.
             </p>
-            <div className="md:col-span-4 md:text-right font-mono text-[11px] uppercase tracking-widest text-white/40">
-              <p>Archive Assemblage</p>
-              <p className="text-[#C4B5FD] mt-1">2024 — 2026</p>
+            <div className="md:col-span-2 md:text-right font-mono text-[11px] uppercase tracking-widest text-white/45">
+              <p className="text-[#C4B5FD]">2024 — 2026</p>
             </div>
           </div>
         </div>
 
         {/* Fragmented Asymmetric Project Gallery */}
-        <div className="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-x-8 gap-y-16 items-start">
+        <div className="mt-10 sm:mt-14 grid grid-cols-1 lg:grid-cols-12 gap-x-8 gap-y-10 sm:gap-y-12 lg:gap-y-16 items-start">
           {projects.map((project, idx) => {
             const isHovered = hoveredId === project.id;
 

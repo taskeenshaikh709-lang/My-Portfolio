@@ -2,13 +2,13 @@ import { Link, useLocation } from 'react-router-dom';
 import { GithubIcon, LinkedinIcon } from './BrandIcons';
 import { profile } from '../data/profile';
 
+const currentYear = new Date().getFullYear();
+
 export default function Footer() {
   const location = useLocation();
   const isDarkRoute =
     location.pathname.startsWith('/projects') ||
     location.pathname.startsWith('/skills');
-
-  const currentYear = new Date().getFullYear();
 
   return (
     <footer

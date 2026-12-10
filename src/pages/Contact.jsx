@@ -55,14 +55,14 @@ export default function Contact() {
   };
 
   return (
-    <PageTransition className="bg-[#F8F7F3] text-[#111111] min-h-screen pt-28 sm:pt-36 pb-20 editorial-grain">
-      <div className="max-w-7xl mx-auto px-5 sm:px-8">
+    <PageTransition className="bg-[#F8F7F3] text-[#111111] min-h-screen pt-24 sm:pt-32 pb-16 sm:pb-20 editorial-grain overflow-x-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8">
         {/* Header */}
-        <div className="border-b border-[#111111]/12 pb-10">
-          <p className="font-mono text-xs uppercase tracking-[0.22em] text-[#777777]">
-            05 // Get in Touch
+        <div className="border-b border-[#111111]/12 pb-8 sm:pb-10">
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#777777]">
+            Get in Touch
           </p>
-          <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl mt-4 leading-[1.05]">
+          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl mt-3 leading-[1.08]">
             Have an idea?{' '}
             <span className="italic block sm:inline">
               Let&apos;s create something meaningful.
@@ -70,7 +70,7 @@ export default function Contact() {
           </h1>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 mt-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 mt-8 sm:mt-12">
           {/* Left: Direct Channels */}
           <div className="lg:col-span-5 space-y-8">
             <p className="text-base text-[#555555] leading-relaxed">
